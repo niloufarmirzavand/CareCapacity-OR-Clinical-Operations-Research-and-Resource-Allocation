@@ -1,0 +1,5 @@
+machine_id,room,capabilities,open_minutes,maintenance_dates,booked_start_pct,booked_end_pct
+LINAC-1,Vault A,3D;IMRT;VMAT;SRS,600,2027-01-13;2027-02-10,88,30
+LINAC-2,Vault B,3D;IMRT;VMAT,600,2027-01-20,85,25
+LINAC-3,Vault C,3D;IMRT;VMAT,540,2027-01-27,90,35
+LINAC-4,Vault D,3D;IMRT,480,2027-02-03,80,20

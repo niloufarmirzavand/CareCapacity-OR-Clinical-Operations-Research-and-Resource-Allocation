@@ -1,0 +1,17 @@
+staff_id,role,weekdays,hours_per_day,leave_dates
+RTT-01,therapist,all,8,2027-02-10
+RTT-02,therapist,all,8,2027-01-04;2027-01-19
+RTT-03,therapist,all,8,2027-01-06;2027-02-11
+RTT-04,therapist,all,8,2027-02-18
+RTT-05,therapist,all,8,2027-01-27
+RTT-06,therapist,all,8,
+RTT-07,therapist,all,8,
+RTT-08,therapist,all,8,2027-01-07;2027-01-08;2027-02-18
+RTT-09,therapist,all,8,2027-01-29
+PHY-01,physicist,all,8,2027-02-05
+PHY-02,physicist,all,8,2027-01-27;2027-02-12
+PHY-03,physicist,mon;wed;fri,8,2027-01-29
+DOS-01,dosimetrist,all,8,
+DOS-02,dosimetrist,all,8,2027-01-26;2027-02-03
+DOS-03,dosimetrist,all,8,2027-01-19;2027-02-02;2027-02-10
+DOS-04,dosimetrist,tue;wed;thu,8,2027-01-20;2027-01-27
